@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pending Loans - Admin</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<nav class="dashboard-nav">
+    <div class="logo">🏦 LMS Admin</div>
+    <div class="nav-links">
+        <span>Admin Panel</span>
+        <button onclick="logout()" class="btn-logout">Logout</button>
+    </div>
+</nav>
+
+<div class="dashboard-container">
+    <aside class="sidebar">
+        <a href="admin-dashboard.html">Dashboard</a>
+        <a href="admin-loans.html">All Loans</a>
+        <a href="admin-pending.html" class="active">Pending Loans</a>
+        <a href="admin-register.html">Admin Register</a>
+    </aside>
+
+    <main class="main-content">
+        <h1>Pending Loan Applications</h1>
+
+        <div id="pendingLoansList"></div>
+    </main>
+</div>
+
+<script src="js/utils.js"></script>
+<script src="js/admin-pending.js"></script>
+</body>
+</html>

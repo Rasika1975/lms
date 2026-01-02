@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Loans - Admin</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<nav class="dashboard-nav">
+    <div class="logo">🏦 LMS Admin</div>
+    <div class="nav-links">
+        <span>Admin Panel</span>
+        <button onclick="logout()" class="btn-logout">Logout</button>
+    </div>
+</nav>
+
+<div class="dashboard-container">
+    <aside class="sidebar">
+        <a href="admin-dashboard.html">Dashboard</a>
+        <a href="admin-loans.html" class="active">All Loans</a>
+        <a href="admin-pending.html">Pending Loans</a>
+        <a href="admin-register.html">Admin Register</a>
+    </aside>
+
+    <main class="main-content">
+        <h1>All Loan Applications</h1>
+
+        <div class="loan-filters">
+            <select id="statusFilter" onchange="filterLoans()">
+                <option value="all">All Statuses</option>
+                <option value="PENDING">Pending</option>
+                <option value="APPROVED">Approved</option>
+                <option value="REJECTED">Rejected</option>
+                <option value="DISBURSED">Disbursed</option>
+            </select>
+        </div>
+
+        <div id="allLoansList"></div>
+    </main>
+</div>
+
+<script src="js/utils.js"></script>
+<script src="js/admin-loans.js"></script>
+</body>
+</html>

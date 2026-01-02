@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Loans - LMS</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<nav class="dashboard-nav">
+    <div class="logo">🏦 LMS</div>
+    <div class="nav-links">
+        <span id="userName">Welcome</span>
+        <button onclick="logout()" class="btn-logout">Logout</button>
+    </div>
+</nav>
+
+<div class="dashboard-container">
+    <aside class="sidebar">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="apply-loan.html">Apply Loan</a>
+        <a href="my-loans.html" class="active">My Loans</a>
+        <a href="profile.html">Profile</a>
+    </aside>
+
+    <main class="main-content">
+        <h1>My Loan Applications</h1>
+
+        <div class="loans-list" id="loansList">
+            <!-- Loans will be loaded here -->
+        </div>
+    </main>
+</div>
+
+<!-- EMI Modal -->
+<div id="emiModal" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal()">&times;</span>
+        <h2>EMI Schedule</h2>
+        <div id="emiScheduleContent"></div>
+    </div>
+</div>
+
+<script src="js/utils.js"></script>
+<script src="js/my-loans.js"></script>
+</body>
+</html>

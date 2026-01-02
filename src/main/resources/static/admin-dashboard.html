@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - LMS</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<nav class="dashboard-nav">
+    <div class="logo">🏦 LMS Admin</div>
+    <div class="nav-links">
+        <span>Admin Panel</span>
+        <button onclick="logout()" class="btn-logout">Logout</button>
+    </div>
+</nav>
+
+<div class="dashboard-container">
+    <aside class="sidebar">
+        <a href="admin-dashboard.html" class="active">Dashboard</a>
+        <a href="admin-loans.html">All Loans</a>
+        <a href="admin-pending.html">Pending Loans</a>
+    </aside>
+
+    <main class="main-content">
+        <h1>Admin Dashboard</h1>
+
+        <div id="dashboardStats">
+            <!-- Stats will be loaded here -->
+        </div>
+        
+        <div id="recentApplications">
+            <!-- Recent applications will be loaded here -->
+        </div>
+    </main>
+</div>
+
+<script src="js/utils.js"></script>
+<script src="js/login.js"></script>
+<script src="js/admin-dashboard.js"></script>
+</body>
+</html>

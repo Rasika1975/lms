@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile - LMS</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<nav class="dashboard-nav">
+    <div class="logo">🏦 LMS</div>
+    <div class="nav-links">
+        <span id="userName">Welcome</span>
+        <button onclick="logout()" class="btn-logout">Logout</button>
+    </div>
+</nav>
+
+<div class="dashboard-container">
+    <aside class="sidebar">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="apply-loan.html">Apply Loan</a>
+        <a href="my-loans.html">My Loans</a>
+        <a href="profile.html" class="active">Profile</a>
+    </aside>
+
+    <main class="main-content">
+        <h1>Profile</h1>
+        
+        <div id="profileContainer">
+            <!-- Profile content will be loaded here -->
+        </div>
+    </main>
+</div>
+
+<script src="js/utils.js"></script>
+<script src="js/profile.js"></script>
+</body>
+</html>

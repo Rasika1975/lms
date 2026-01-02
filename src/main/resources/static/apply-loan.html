@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apply Loan - LMS</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<nav class="dashboard-nav">
+    <div class="logo">🏦 LMS</div>
+    <div class="nav-links">
+        <span id="userName">Welcome</span>
+        <button onclick="logout()" class="btn-logout">Logout</button>
+    </div>
+</nav>
+
+<div class="dashboard-container">
+    <aside class="sidebar">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="apply-loan.html" class="active">Apply Loan</a>
+        <a href="my-loans.html">My Loans</a>
+        <a href="profile.html">Profile</a>
+    </aside>
+
+    <main class="main-content">
+        <h1>Apply for Loan</h1>
+
+        <form id="loanForm" class="loan-form">
+            <div class="form-row">
+                <div class="form-group">
+                    <label>Loan Type</label>
+                    <select id="loanType" required>
+                        <option value="">Select Loan Type</option>
+                        <option value="PERSONAL">Personal Loan</option>
+                        <option value="HOME">Home Loan</option>
+                        <option value="CAR">Car Loan</option>
+                        <option value="EDUCATION">Education Loan</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Loan Amount (₹)</label>
+                    <input type="number" id="loanAmount" placeholder="Enter amount" min="10000" required>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label>Interest Rate (%)</label>
+                    <input type="number" id="interestRate" placeholder="e.g., 10.5" step="0.1" min="1" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Tenure (Months)</label>
+                    <select id="tenure" required>
+                        <option value="">Select Tenure</option>
+                        <option value="6">6 Months</option>
+                        <option value="12">12 Months</option>
+                        <option value="24">24 Months</option>
+                        <option value="36">36 Months</option>
+                        <option value="48">48 Months</option>
+                        <option value="60">60 Months</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="emi-calculator">
+                <h3>EMI Calculator</h3>
+                <div class="emi-result">
+                    <p>Monthly EMI: <span id="monthlyEmi">₹0</span></p>
+                    <p>Total Interest: <span id="totalInterest">₹0</span></p>
+                    <p>Total Amount: <span id="totalAmount">₹0</span></p>
+                </div>
+                <button type="button" onclick="calculateEMI()" class="btn">Calculate EMI</button>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-large">Submit Application</button>
+        </form>
+    </main>
+</div>
+
+<script src="js/utils.js"></script>
+<script src="js/apply-loan.js"></script>
+</body>
+</html>
